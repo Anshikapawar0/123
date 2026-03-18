@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-scooter",
+      "description": "Modern electric scooter on a city street",
+      "imageUrl": "https://picsum.photos/seed/ev1/1200/600",
+      "imageHint": "electric scooter"
+    },
+    {
+      "id": "scooter-1",
+      "description": "Sarle Model X - Sporty Electric Scooter",
+      "imageUrl": "https://picsum.photos/seed/scoot1/600/400",
+      "imageHint": "scooter electric"
+    },
+    {
+      "id": "scooter-2",
+      "description": "Sarle City Lite - Compact EV",
+      "imageUrl": "https://picsum.photos/seed/scoot2/600/400",
+      "imageHint": "moped electric"
+    },
+    {
+      "id": "scooter-3",
+      "description": "Sarle Pro Max - Long Range",
+      "imageUrl": "https://picsum.photos/seed/scoot3/600/400",
+      "imageHint": "motorcycle electric"
+    },
+    {
+      "id": "accessory-helmet",
+      "description": "Smart EV Helmet",
+      "imageUrl": "https://picsum.photos/seed/acc1/400/400",
+      "imageHint": "motorcycle helmet"
+    },
+    {
+      "id": "accessory-charger",
+      "description": "Fast Charger Pro",
+      "imageUrl": "https://picsum.photos/seed/acc2/400/400",
+      "imageHint": "electric charger"
+    },
+    {
+      "id": "accessory-cover",
+      "description": "All-weather Scooter Cover",
+      "imageUrl": "https://picsum.photos/seed/acc3/400/400",
+      "imageHint": "scooter cover"
+    }
+  ]
+}
