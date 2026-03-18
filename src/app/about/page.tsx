@@ -22,12 +22,14 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl shadow-primary/10">
-            <Image 
-              src={heroImg?.imageUrl || ''} 
-              alt="Our Dealership" 
-              fill 
-              className="object-cover"
-            />
+            {heroImg?.imageUrl && (
+              <Image 
+                src={heroImg.imageUrl} 
+                alt="Our Dealership" 
+                fill 
+                className="object-cover"
+              />
+            )}
           </div>
         </div>
 

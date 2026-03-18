@@ -13,13 +13,15 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative h-[90vh] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src={heroImg?.imageUrl || ''}
-            alt="Hero background"
-            fill
-            className="object-cover opacity-30"
-            priority
-          />
+          {heroImg?.imageUrl && (
+            <Image
+              src={heroImg.imageUrl}
+              alt="Hero background"
+              fill
+              className="object-cover opacity-30"
+              priority
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         </div>
 

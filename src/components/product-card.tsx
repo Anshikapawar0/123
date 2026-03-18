@@ -28,12 +28,19 @@ export default function ProductCard({ product }: ProductCardProps) {
     <Card className="overflow-hidden glass-card group flex flex-col h-full hover:border-primary/50 transition-all duration-300">
       <CardHeader className="p-0">
         <div className="relative aspect-[4/3] overflow-hidden">
-          <Image
-            src={product.image}
-            alt={product.name}
-            fill
-            className="object-cover transition-transform duration-500 group-hover:scale-110"
-          />
+          {product.image && (
+            <Image
+              src={product.image}
+              alt={product.name}
+              fill
+              className="object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+          )}
+          {!product.image && (
+            <div className="absolute inset-0 bg-muted flex items-center justify-center">
+              <Zap className="h-12 w-12 text-primary opacity-20" />
+            </div>
+          )}
           <div className="absolute top-2 right-2">
             <Badge variant="secondary" className="bg-background/80 backdrop-blur-sm border-none">
               {product.type === 'scooter' ? 'EV Scooter' : 'Accessory'}
